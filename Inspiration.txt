@@ -1,0 +1,2 @@
+https://pilusion.com/
+paper: String Art: Towards Computational Fabrication of String Images

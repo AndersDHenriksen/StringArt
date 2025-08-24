@@ -1,0 +1,14 @@
+[project]
+name = "StringArt"
+version = "0.1.0"
+description = "String art generation tool"
+authors = ["Anders Henriksen"]
+
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.21.0",
+    "opencv-python>=4.5.0",
+    "matplotlib>=3.4.0",
+    "skimage",
+    "vision @ git+https://github.com/AndersDHenriksen/Vision",
+]
